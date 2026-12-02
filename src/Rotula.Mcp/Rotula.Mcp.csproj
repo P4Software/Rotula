@@ -43,7 +43,7 @@
     <!-- Official C# MCP SDK: MIT. -->
     <PackageReference Include="ModelContextProtocol" Version="2.2.0" />
     <!-- Generic host (MIT): runs the MCP stdio transport and gives dependency injection. -->
-    <PackageReference Include="Microsoft.Extensions.Hosting" Version="10.0.10" />
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="11.0.0" />
   </ItemGroup>
 
 </Project>
